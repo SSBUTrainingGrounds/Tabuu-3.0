@@ -21,9 +21,6 @@ class Tabuu3(commands.Bot):
         # This will only really matter if we set multiple command_prefixes in the future.
         self.main_prefix = "%"
 
-        # To be used in the stats command.
-        self.version_number = "9.37.0"
-
         self.matchmaking_pings = {
             "singles": {},
             "doubles": {},

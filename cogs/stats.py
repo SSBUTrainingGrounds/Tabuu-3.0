@@ -347,7 +347,6 @@ Uptime: {str(datetime.timedelta(seconds=uptime_seconds)).split('.', maxsplit=1)[
 
         software_description = f"""
 ```yml
-Tabuu 3.0: {self.bot.version_number}
 Python: {platform.python_version()}
 discord.py: {discord.__version__}
 ```

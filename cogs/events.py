@@ -36,7 +36,6 @@ class Events(commands.Cog):
             "1% Evil, 99% Hot Gas.",
             "↑ ↑ ↓ ↓ ← → ← → B A Start",
             "{members} Members",
-            "Version {version}",
         ]
     )
 
@@ -47,7 +46,6 @@ class Events(commands.Cog):
             activity=discord.Game(
                 next(self.status).format(
                     members=len(set(self.bot.get_all_members())),
-                    version=self.bot.version_number,
                     prefix=self.bot.main_prefix,
                 )
             )
